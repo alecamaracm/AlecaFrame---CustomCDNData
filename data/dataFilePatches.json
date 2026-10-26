@@ -1,16 +1,4 @@
 {
-    "RivenWeapons": [
-        {
-            "uniqueName": "/Lotus/Weapons/Tenno/Bayonet/TnBayonetMeleeWeapon",
-            "type": "Add",
-            "data": {
-                "name": "Vinquibus (Melee)",
-                "imageName": "TnBayonetRifle.png",
-                "omegaAtt": 1.2,
-                "rivenUID": "/Lotus/Upgrades/Mods/Randomized/PlayerMeleeWeaponRandomModRare"
-            }
-        }
-    ],
     "Secondary": [
 		{
             "uniqueName": "/Lotus/Weapons/Tenno/Grimoire/TnDoppelgangerGrimoire",
